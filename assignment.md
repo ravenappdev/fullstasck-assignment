@@ -29,6 +29,6 @@ Handle unclear or unsafe edits gracefully (show message, don’t break Markdown)
 
 ## What We’re Looking For
 
-- Clean, accessible UI  
+- Clean, accessible UI with focus on UX and functionalities
 - Modular frontend code  
-- Safe LLM integration  
+- Safe LLM integration
